@@ -1,0 +1,2 @@
+# Sleep, rain and ocean sounds. One artist per line, spelled as Spotify spells it.
+# Their plays count towards the total plays and minutes, and are left out of everything else.

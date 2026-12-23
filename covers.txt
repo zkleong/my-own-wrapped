@@ -1,0 +1,5 @@
+# Covers to count together with the original song, in "the ones I put on" and the later videos.
+# One song per line:  song title | original artist | cover artist | another cover artist ...
+# Write the title in lower case, without anything in brackets.
+# Example (uncomment to use):
+# the winner takes it all | ABBA | Meryl Streep

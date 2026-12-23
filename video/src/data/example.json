@@ -1,0 +1,314 @@
+{
+  "example": true,
+  "from": "2026-01-01",
+  "to": "2026-11-15",
+  "totals": {
+    "plays": 1666,
+    "picks": 572,
+    "minutes": 5714,
+    "artists": 11
+  },
+  "songs": {
+    "wrapped": [
+      {
+        "rank": 1,
+        "id": "paper lanterns The Night Ferries",
+        "title": "Paper Lanterns",
+        "subtitle": "The Night Ferries",
+        "value": 229,
+        "picks": 116
+      },
+      {
+        "rank": 2,
+        "id": "slow train home The Night Ferries",
+        "title": "Slow Train Home",
+        "subtitle": "The Night Ferries",
+        "value": 178,
+        "picks": 88
+      },
+      {
+        "rank": 3,
+        "id": "blue umbrella Ada Finch",
+        "title": "Blue Umbrella",
+        "subtitle": "Ada Finch",
+        "value": 150,
+        "picks": 62
+      },
+      {
+        "rank": 4,
+        "id": "kettle on Marlow & June",
+        "title": "Kettle On",
+        "subtitle": "Marlow & June",
+        "value": 145,
+        "picks": 10
+      },
+      {
+        "rank": 5,
+        "id": "left my keys Ada Finch",
+        "title": "Left My Keys",
+        "subtitle": "Ada Finch",
+        "value": 138,
+        "picks": 47
+      }
+    ],
+    "picks": [
+      {
+        "rank": 1,
+        "id": "paper lanterns The Night Ferries",
+        "title": "Paper Lanterns",
+        "subtitle": "The Night Ferries",
+        "value": 116,
+        "picks": 116
+      },
+      {
+        "rank": 2,
+        "id": "slow train home The Night Ferries",
+        "title": "Slow Train Home",
+        "subtitle": "The Night Ferries",
+        "value": 88,
+        "picks": 88
+      },
+      {
+        "rank": 3,
+        "id": "blue umbrella Ada Finch",
+        "title": "Blue Umbrella",
+        "subtitle": "Ada Finch",
+        "value": 62,
+        "picks": 62
+      },
+      {
+        "rank": 4,
+        "id": "window seat Tomas Vale",
+        "title": "Window Seat",
+        "subtitle": "Tomas Vale",
+        "value": 58,
+        "picks": 58
+      },
+      {
+        "rank": 5,
+        "id": "good morning ghost Tomas Vale",
+        "title": "Good Morning Ghost",
+        "subtitle": "Tomas Vale",
+        "value": 53,
+        "picks": 53
+      }
+    ]
+  },
+  "artists": {
+    "wrapped": [
+      {
+        "rank": 1,
+        "id": "The Night Ferries",
+        "title": "The Night Ferries",
+        "subtitle": "Paper Lanterns",
+        "value": 407
+      },
+      {
+        "rank": 2,
+        "id": "Ada Finch",
+        "title": "Ada Finch",
+        "subtitle": "Blue Umbrella",
+        "value": 288
+      },
+      {
+        "rank": 3,
+        "id": "Cardigan Club",
+        "title": "Cardigan Club",
+        "subtitle": "Sunday Shoes",
+        "value": 202
+      },
+      {
+        "rank": 4,
+        "id": "Harbour Lights",
+        "title": "Harbour Lights",
+        "subtitle": "Eleven Bridges",
+        "value": 183
+      },
+      {
+        "rank": 5,
+        "id": "Tomas Vale",
+        "title": "Tomas Vale",
+        "subtitle": "Good Morning Ghost",
+        "value": 156
+      }
+    ],
+    "picks": [
+      {
+        "rank": 1,
+        "id": "The Night Ferries",
+        "title": "The Night Ferries",
+        "subtitle": "Paper Lanterns",
+        "value": 204
+      },
+      {
+        "rank": 2,
+        "id": "Tomas Vale",
+        "title": "Tomas Vale",
+        "subtitle": "Window Seat",
+        "value": 111
+      },
+      {
+        "rank": 3,
+        "id": "Ada Finch",
+        "title": "Ada Finch",
+        "subtitle": "Blue Umbrella",
+        "value": 109
+      },
+      {
+        "rank": 4,
+        "id": "Ines Rowe",
+        "title": "Ines Rowe",
+        "subtitle": "Postcards",
+        "value": 62
+      },
+      {
+        "rank": 5,
+        "id": "Harbour Lights",
+        "title": "Harbour Lights",
+        "subtitle": "Salt and Honey",
+        "value": 22
+      }
+    ]
+  },
+  "skipPlay": [
+    {
+      "title": "Sunday Shoes",
+      "artist": "Cardigan Club",
+      "skips": 54,
+      "plays": 132
+    },
+    {
+      "title": "Eleven Bridges",
+      "artist": "Harbour Lights",
+      "skips": 30,
+      "plays": 97
+    },
+    {
+      "title": "Moonlit Laundry",
+      "artist": "Cardigan Club",
+      "skips": 24,
+      "plays": 70
+    },
+    {
+      "title": "Kettle On",
+      "artist": "Marlow & June",
+      "skips": 19,
+      "plays": 145
+    },
+    {
+      "title": "Salt and Honey",
+      "artist": "Harbour Lights",
+      "skips": 19,
+      "plays": 86
+    },
+    {
+      "title": "Tiny Fires",
+      "artist": "Ines Rowe",
+      "skips": 15,
+      "plays": 63
+    }
+  ],
+  "constant": {
+    "title": "Paper Lanterns",
+    "artist": "The Night Ferries",
+    "perMonth": [
+      {
+        "month": "2026-01-01",
+        "plays": 23,
+        "picks": 8
+      },
+      {
+        "month": "2026-02-01",
+        "plays": 22,
+        "picks": 10
+      },
+      {
+        "month": "2026-03-01",
+        "plays": 18,
+        "picks": 6
+      },
+      {
+        "month": "2026-04-01",
+        "plays": 16,
+        "picks": 8
+      },
+      {
+        "month": "2026-05-01",
+        "plays": 17,
+        "picks": 7
+      },
+      {
+        "month": "2026-06-01",
+        "plays": 26,
+        "picks": 18
+      },
+      {
+        "month": "2026-07-01",
+        "plays": 21,
+        "picks": 13
+      },
+      {
+        "month": "2026-08-01",
+        "plays": 19,
+        "picks": 9
+      },
+      {
+        "month": "2026-09-01",
+        "plays": 24,
+        "picks": 15
+      },
+      {
+        "month": "2026-10-01",
+        "plays": 33,
+        "picks": 19
+      },
+      {
+        "month": "2026-11-01",
+        "plays": 10,
+        "picks": 3
+      }
+    ]
+  },
+  "comebacks": {
+    "minYears": 3,
+    "yearsWithPlays": [2021, 2022, 2023, 2024, 2025, 2026],
+    "songs": [
+      {
+        "title": "Cassette Heart",
+        "artist": "Milo Hart",
+        "first": "2021-08-30",
+        "before": "2022-07-26",
+        "back": "2026-06-30",
+        "gapDays": 1435,
+        "playsSince": 3
+      },
+      {
+        "title": "Northbound",
+        "artist": "Velvet Parade",
+        "first": "2021-07-01",
+        "before": "2022-09-04",
+        "back": "2026-05-16",
+        "gapDays": 1350,
+        "playsSince": 2
+      },
+      {
+        "title": "Hallway Dancing",
+        "artist": "Juno Park",
+        "first": "2021-05-02",
+        "before": "2022-10-14",
+        "back": "2026-04-01",
+        "gapDays": 1265,
+        "playsSince": 4
+      },
+      {
+        "title": "Polaroid Summer",
+        "artist": "Velvet Parade",
+        "first": "2021-03-03",
+        "before": "2022-11-23",
+        "back": "2026-02-15",
+        "gapDays": 1180,
+        "playsSince": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+# Follows the README with made-up data on Windows, Mac and Linux. Start it from the Actions tab.
+name: Test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install the R packages
+        run: install.packages(c("jsonlite", "dplyr", "lubridate"))
+        shell: Rscript {0}
+      - name: Count the made-up data
+        run: Rscript R/wrapped.R
+      - name: Same numbers as the example
+        run: |
+          read <- function(f) jsonlite::fromJSON(file.path("video/src/data", f))
+          stopifnot(isTRUE(all.equal(read("wrapped.json"), read("example.json"))))
+        shell: Rscript {0}
+      - name: Make every video
+        working-directory: video
+        run: |
+          npm install
+          npm run render
+      - name: Put a history in data, in a folder with spaces and with titles in other scripts
+        run: |
+          source("R/example_data.R")
+          dir <- "data/Spotify Extended Streaming History"
+          dir.create(dir)
+          make_example(dir, "2026-01-01", "2026-11-15")
+          f <- list.files(dir, full.names = TRUE)
+          d <- jsonlite::fromJSON(f)
+          d$master_metadata_track_name[d$master_metadata_track_name == "Paper Lanterns"] <- "\u7eb8\u706f\u7b3c \u041d\u043e\u0447\u044c"
+          jsonlite::write_json(d, f, auto_unbox = TRUE)
+        shell: Rscript {0}
+      - name: Count that history
+        run: Rscript R/wrapped.R
+      - name: The title survived
+        run: |
+          d <- jsonlite::fromJSON("video/src/data/wrapped.json")
+          stopifnot(!d$example, d$songs$picks$title[1] == "\u7eb8\u706f\u7b3c \u041d\u043e\u0447\u044c")
+        shell: Rscript {0}
+      - name: Make the pictures, and one video by name
+        working-directory: video
+        run: |
+          npm run stills
+          npm run render -- wide-2-songs
+      - name: Git ignores all of it
+        shell: bash
+        run: |
+          git status --short
+          test -z "$(git status --porcelain)"
+          test "$(ls video/out/*/*.jpg | wc -l)" -eq 14
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pictures-${{ matrix.os }}
+          path: |
+            video/out/**/*.jpg
+            video/out/**/*.mp4
+          retention-days: 3

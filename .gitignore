@@ -1,0 +1,11 @@
+# Your listening history and anything made from it stays on your computer
+/data/*
+!/data/README.md
+/video/src/data/wrapped.json
+/video/out/
+Streaming_History_*.json
+
+node_modules/
+.Rhistory
+.RData
+.DS_Store
