@@ -19,6 +19,8 @@ There is no real listening data in this repository. The bands in the example are
 - A computer that [Remotion supports](https://www.remotion.dev/docs/): Windows, macOS 15 or newer, or a recent Linux
   such as Ubuntu 22.04
 
+Tested on Windows and Linux. It should work on a Mac too, but I haven't been able to test that yet.
+
 On Windows, if `Rscript` isn't found, open `R/wrapped.R` in RStudio or Positron and run the same command in its
 terminal, or use the full path, such as `& "C:\Program Files\R\R-4.5.2\bin\Rscript.exe" R/wrapped.R`. On Linux, if the
 videos don't start, install [these packages](https://www.remotion.dev/docs/miscellaneous/linux-dependencies).
